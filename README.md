@@ -22,32 +22,66 @@ research → experiment → build → learn
 - **Systems programming:** operating systems, low-level development, and how software interacts with hardware.
 - **Quantum computing:** building foundations and exploring its applications.
 
-## `ls selected-projects/`
+## `ls ./featured-projects`
 
-### [Demonstra](https://github.com/buraksal52/demonstra)
+```text
+demonstra/       dApp inspection & observable UX
+lucidui/         explainable interface evaluation
+miv-blockspace/  blockchain observability & gas research
+veceth-agent/    agent spending-policy research
+ghostellar/      Stellar hackathon project
+```
+
+### `01 / DEMONSTRA`
+
+> See what your dApp hides.
+
 An evidence-driven inspector for Monad dApps. It observes wallet interactions, user flows, and RPC traffic, then reports findings with supporting evidence.
 
-**Monad Blitz Antalya — 1st place** · `TypeScript` `Python` `Playwright` `React`
+🏆 **Monad Blitz Antalya — 1st place**  
+`TypeScript` `Python` `Playwright` `React`  
+↳ [Repository](https://github.com/buraksal52/demonstra)
 
-### [LucidUI](https://github.com/buraksal52/lucid_ui)
-A research project that measures visual and accessibility signals in user interfaces. Its goal is to make interface evaluation more explainable, while leaving the final judgment to people.
+---
 
-**HCI-E 2026 — accepted conference paper** · `HCI` `Computer Vision` `FastAPI`
+### `02 / LUCIDUI`
 
-### [MIV Blockspace](https://github.com/buraksal52/miv_blockspace)
+> A flashlight, not a judge.
+
+A research project that measures visual and accessibility signals in user interfaces, making evaluation more explainable while leaving the final judgment to people.
+
+📄 **HCI-E 2026 — accepted conference paper**  
+`HCI` `Computer Vision` `FastAPI`  
+↳ [Repository](https://github.com/buraksal52/lucid_ui)
+
+---
+
+### `03 / MIV BLOCKSPACE`
+
 A research prototype for observing spam-like transaction activity on Monad and producing explainable gas-floor recommendations.
 
-**4th place among 27 teams** · `Python` `FastAPI` `Solidity`
+🏆 **4th place among 27 teams**  
+`Python` `FastAPI` `Solidity`  
+↳ [Repository](https://github.com/buraksal52/miv_blockspace)
 
-### VecEth Agent
+---
+
+### `04 / VECETH AGENT`
+
 Research into adaptive spending limits for autonomous agents, supported by a decision-support tool for exploring experimental results. The research uses synthetic data and its findings are conditional.
 
 `Research` `Simulation` `Decision Support`
 
-### ghoStellar
+---
+
+### `05 / GHOSTELLAR`
+
 A Stellar ecosystem hackathon project.
 
-**Stellar Pro Hackathon — Top 6** · `Stellar` `Prototyping`
+🏆 **Stellar Pro Hackathon — Top 6**  
+`Stellar` `Prototyping`
+
+---
 
 ## `cat research.md`
 
