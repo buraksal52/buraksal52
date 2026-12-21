@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-terminal-light.svg">
+  <img alt="Burak SAL — Computer Engineering, Research and Software" src="./assets/profile-terminal-light.svg" width="100%">
+</picture>
+
 # Hi, I'm Burak 👋
 
 **Computer Engineering student · Researcher · Builder**
@@ -8,7 +14,7 @@ I enjoy turning research questions into things people can explore and use — fr
 research → experiment → build → learn
 ```
 
-## What I'm exploring
+## `cat interests.md`
 
 - **Backend and systems:** APIs, software architecture, Linux, reliability, and performance.
 - **AI and evaluation:** AI agents, natural language processing, and measurable, explainable systems.
@@ -16,7 +22,7 @@ research → experiment → build → learn
 - **Systems programming:** operating systems, low-level development, and how software interacts with hardware.
 - **Quantum computing:** building foundations and exploring its applications.
 
-## Selected projects
+## `ls selected-projects/`
 
 ### [Demonstra](https://github.com/buraksal52/demonstra)
 An evidence-driven inspector for Monad dApps. It observes wallet interactions, user flows, and RPC traffic, then reports findings with supporting evidence.
@@ -43,18 +49,18 @@ A Stellar ecosystem hackathon project.
 
 **Stellar Pro Hackathon — Top 6** · `Stellar` `Prototyping`
 
-## Research
+## `cat research.md`
 
 **LucidUI: A Flashlight, Not a Judge for Explainable, Deterministic Evaluation of AI-Generated Interfaces**  
 Accepted at HCI-E 2026 · [Conference book of abstracts](https://hci-e.com/uploads/HCI-E_2026_Book_of_Abstracts.pdf)
 
-## Tools I work with
+## `cat toolbox.txt`
 
 `Python` · `Go` · `Java` · `TypeScript` · `FastAPI` · `PostgreSQL` · `Docker` · `Linux` · `Git`
 
 I'm also exploring C/C++, operating systems, and lower-level engineering.
 
-## Elsewhere
+## `connect --with-me`
 
 [LinkedIn](https://linkedin.com/in/brksal) · [Medium](https://medium.com/@brk52siz) · [X](https://x.com/burak_shal) · [Email](mailto:brk52siz@gmail.com)
 
