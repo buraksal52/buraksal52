@@ -5,9 +5,9 @@
 <path d="M3 48H997" stroke="#d0d7de"/>
 <circle cx="29" cy="25" r="6" fill="#ff5f56"/><circle cx="50" cy="25" r="6" fill="#ffbd2e"/><circle cx="71" cy="25" r="6" fill="#27c93f"/>
 <text x="500" y="30" fill="#57606a" font-family="monospace" font-size="14" text-anchor="middle">buraksal52@github: ~/profile</text>
-<text x="32" y="81" fill="#1a7f37" font-family="monospace" font-size="16">$ whoami</text>
+<text x="32" y="81" fill="#1a7f37" font-family="monospace" font-size="16">PROFILE</text>
 <text x="32" y="121" fill="#1f2328" font-family="monospace" font-weight="700" font-size="32">Burak SAL</text>
 <text x="32" y="151" fill="#0969da" font-family="monospace" font-size="16">Computer Engineering · Research · Software</text>
-<text x="32" y="184" fill="#57606a" font-family="monospace" font-size="15">$ research → experiment → build → learn</text>
+<text x="32" y="184" fill="#57606a" font-family="monospace" font-size="15">research → experiment → build → learn</text>
 <rect x="967" y="190" width="1" height="1" fill="#f6f8fa"/>
 </svg>
