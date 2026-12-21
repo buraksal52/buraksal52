@@ -14,7 +14,7 @@ I enjoy turning research questions into things people can explore and use — fr
 research → experiment → build → learn
 ```
 
-## `cat interests.md`
+## Interests
 
 - **Backend and systems:** APIs, software architecture, Linux, reliability, and performance.
 - **AI and evaluation:** AI agents, natural language processing, and measurable, explainable systems.
@@ -22,7 +22,7 @@ research → experiment → build → learn
 - **Systems programming:** operating systems, low-level development, and how software interacts with hardware.
 - **Quantum computing:** building foundations and exploring its applications.
 
-## `ls ./featured-projects`
+## Featured Projects
 
 ```text
 demonstra/       dApp inspection & observable UX
@@ -83,18 +83,18 @@ A Stellar ecosystem hackathon project.
 
 ---
 
-## `cat research.md`
+## Research
 
 **LucidUI: A Flashlight, Not a Judge for Explainable, Deterministic Evaluation of AI-Generated Interfaces**  
 Accepted at HCI-E 2026 · [Conference book of abstracts](https://hci-e.com/uploads/HCI-E_2026_Book_of_Abstracts.pdf)
 
-## `cat toolbox.txt`
+## Toolbox
 
 `Python` · `Go` · `Java` · `TypeScript` · `FastAPI` · `PostgreSQL` · `Docker` · `Linux` · `Git`
 
 I'm also exploring C/C++, operating systems, and lower-level engineering.
 
-## `connect --with-me`
+## Connect
 
 [LinkedIn](https://linkedin.com/in/brksal) · [Medium](https://medium.com/@brk52siz) · [X](https://x.com/burak_shal) · [Email](mailto:brk52siz@gmail.com)
 
