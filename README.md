@@ -34,6 +34,8 @@ ghostellar/      Stellar hackathon project
 
 ### `01 / DEMONSTRA`
 
+![Demonstra project animation](./assets/projects/demonstra.gif)
+
 > See what your dApp hides.
 
 An evidence-driven inspector for Monad dApps. It observes wallet interactions, user flows, and RPC traffic, then reports findings with supporting evidence.
@@ -45,6 +47,8 @@ An evidence-driven inspector for Monad dApps. It observes wallet interactions, u
 ---
 
 ### `02 / LUCIDUI`
+
+![LucidUI project animation](./assets/projects/lucidui.gif)
 
 > A flashlight, not a judge.
 
@@ -58,6 +62,8 @@ A research project that measures visual and accessibility signals in user interf
 
 ### `03 / MIV BLOCKSPACE`
 
+![MIV Blockspace project animation](./assets/projects/miv.gif)
+
 A research prototype for observing spam-like transaction activity on Monad and producing explainable gas-floor recommendations.
 
 🏆 **4th place among 27 teams**  
@@ -68,6 +74,8 @@ A research prototype for observing spam-like transaction activity on Monad and p
 
 ### `04 / VECETH AGENT`
 
+![VecEth Agent project animation](./assets/projects/veceth.gif)
+
 Research into adaptive spending limits for autonomous agents, supported by a decision-support tool for exploring experimental results. The research uses synthetic data and its findings are conditional.
 
 `Research` `Simulation` `Decision Support`
@@ -75,6 +83,8 @@ Research into adaptive spending limits for autonomous agents, supported by a dec
 ---
 
 ### `05 / GHOSTELLAR`
+
+![ghoStellar project animation](./assets/projects/ghostellar.gif)
 
 A Stellar ecosystem hackathon project.
 
@@ -99,5 +109,29 @@ I'm also exploring C/C++, operating systems, and lower-level engineering.
 [LinkedIn](https://linkedin.com/in/brksal) · [Medium](https://medium.com/@brk52siz) · [X](https://x.com/burak_shal) · [Email](mailto:brk52siz@gmail.com)
 
 ---
+
+```text
+              .      .         .      .
+         o----+------+---------+------+----o
+              |      |         |      |
+          .---+------|---------|------+---.
+          |   |      |         |      |   |
+      o---|---+  .---+---------+---.  +---|---o
+          |      |  .-----------.  |      |
+      o---|------|  |           |  |------|---o
+          |      |  |  RESEARCH |  |      |
+      o---|------|  |     +     |  |------|---o
+          |      |  | ENGINEER  |  |      |
+      o---|------|  |     +     |  |------|---o
+          |      |  |   BUILD   |  |      |
+      o---|------|  |           |  |------|---o
+          |      |  '-----------'  |      |
+      o---|---+  '---+---------+---'  +---|---o
+          |   |      |         |      |   |
+          '---+------|---------|------+---'
+              |      |         |      |
+         o----+------+---------+------+----o
+              .      .         .      .
+```
 
 *From research to reliable systems.*
